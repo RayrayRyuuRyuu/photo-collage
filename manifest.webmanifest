@@ -1,0 +1,17 @@
+{
+  "name": "분할 콜라주",
+  "short_name": "콜라주",
+  "description": "사진을 칸에 나눠 담는 분할 콜라주. 선을 끌면 나란한 줄이 함께 움직이고, 꾹 누르면 그 줄만 움직여요.",
+  "lang": "ko",
+  "start_url": "/photo-collage/",
+  "scope": "/photo-collage/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3efe6",
+  "theme_color": "#0d7a70",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
